@@ -1,0 +1,34 @@
+# Python environments, builds & caches
+.venv/
+.venv-portable/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data files, model checkpoints, outputs & logs
+data/
+results/
+release/
+logs/
+.cache/
+*.parquet
+*.parquet.tmp
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.gtf
+*.gtf.gz
+*.a3m
+*.sto
+*.h5
+*.safetensors
+*.pt
+*.bin
+*.out
+*.err
